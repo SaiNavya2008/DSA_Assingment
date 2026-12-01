@@ -17,3 +17,7 @@ C++
 Compilation
 
 g++ -Wall -Wextra -std=c++17 filename.cpp -o output
+
+Testing
+
+All five programs were compiled using C++17 and tested with sample inputs.
